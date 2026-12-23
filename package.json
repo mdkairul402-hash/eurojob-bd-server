@@ -1,1 +1,1 @@
-{"description":"EuroJob BD free-tier backend: owner/admin/user auth, companies, interest form (no payment/passport), notifications, coins, tracker, library sync","engines":{"node":">=18"},"name":"eurojob-bd-server","private":true,"scripts":{"start":"node src/server.js","test":"node test/smoke.js"},"type":"commonjs","version":"0.1.0"}
+{"name":"eurojob-bd-server","version":"0.1.0","private":true,"type":"commonjs","engines":{"node":">=18"},"scripts":{"start":"node server.js"}}
